@@ -14,6 +14,15 @@
 - M3U：https://raw.githubusercontent.com/leop017/fptv/main/iptv-tested.m3u
 - TXT：https://raw.githubusercontent.com/leop017/fptv/main/iptv-tested.txt
 
+## 国内备用镜像（gh-proxy，内容与主链接同步）
+
+主链接打不开或很慢时用这些：
+
+- 全量版 TXT：https://gh-proxy.com/https://raw.githubusercontent.com/leop017/fptv/main/iptv.txt
+- 全量版 M3U：https://gh-proxy.com/https://raw.githubusercontent.com/leop017/fptv/main/iptv.m3u
+- 测速版 TXT：https://gh-proxy.com/https://raw.githubusercontent.com/leop017/fptv/main/iptv-tested.txt
+- 测速版 M3U：https://gh-proxy.com/https://raw.githubusercontent.com/leop017/fptv/main/iptv-tested.m3u
+
 ## 分组频道数
 
 | 分组 | 全量版 | 测速版 |
