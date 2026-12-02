@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Cartoon Network (Japan)" tvg-name="Cartoon Network (Japan)" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Cartoon Network (Japan).png" group-title="🕘️更新时间",2026-12-02 13:25:28
+#EXTINF:-1 tvg-id="Cartoon Network (Japan)" tvg-name="Cartoon Network (Japan)" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Cartoon Network (Japan).png" group-title="🕘️更新时间",2026-12-02 17:40:22
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 #EXTINF:-1 tvg-id="Cartoon Network (Japan)" tvg-name="Cartoon Network (Japan)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="日本",Cartoon Network (Japan)
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
@@ -19,6 +19,8 @@ https://fujitv4.mov3.co/hls/fujitv.m3u8
 https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
 #EXTINF:-1 tvg-id="MTV" tvg-name="MTV (Japan)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="日本",MTV (Japan)
 http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
+#EXTINF:-1 tvg-id="NHK General TV JOJG-DTV" tvg-name="NHK General TV JOJG-DTV" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="日本",NHK General TV JOJG-DTV
+https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
 #EXTINF:-1 tvg-id="Nippon TV" tvg-name="Nippon TV" tvg-logo="https://i.imgur.com/IxD8V5X.png" group-title="日本",Nippon TV
 #EXTVLCOPT:http-referrer=https://mov3.co/
 #EXTVLCOPT:http-referer=https://mov3.co/
@@ -109,6 +111,8 @@ http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 http://123.140.197.22/stream/1/play.m3u8
 #EXTINF:-1 tvg-id="Home & Shopping" tvg-name="Home & Shopping" tvg-logo="https://i.imgur.com/IcexRXG.png" group-title="韩国",Home & Shopping
 https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8
+#EXTINF:-1 tvg-id="Hyundai Home Shopping" tvg-name="Hyundai Home Shopping" tvg-logo="https://i.imgur.com/NJpECmq.png" group-title="韩国",Hyundai Home Shopping
+https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8
 #EXTINF:-1 tvg-id="Hyundai Home Shopping + Shop" tvg-name="Hyundai Home Shopping + Shop" tvg-logo="https://i.imgur.com/DoNOuZE.png" group-title="韩国",Hyundai Home Shopping + Shop
 https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="KCTV" tvg-name="KCTV" tvg-logo="https://i.imgur.com/IHkZpaI.png" group-title="韩国",KCTV
@@ -145,6 +149,10 @@ http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
 https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8
 #EXTINF:-1 tvg-id="Beautiful Life TV" tvg-name="Beautiful Life TV" tvg-logo="https://i.imgur.com/hkwcBM9.png" group-title="台湾",Beautiful Life TV
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="CGNTV Chinese" tvg-name="CGNTV Chinese" tvg-logo="https://i.imgur.com/bPoPAbR.png" group-title="台湾",CGNTV Chinese
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-id="Dali TV" tvg-name="Dali TV" tvg-logo="https://i.imgur.com/pFIMLsA.png" group-title="台湾",Dali TV
+http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 #EXTINF:-1 tvg-id="Good 2" tvg-name="Good 2" tvg-logo="https://i.imgur.com/YxFRoft.png" group-title="台湾",Good 2
 https://live.streamingfast.net/osmflivech2.m3u8
 #EXTINF:-1 tvg-id="Good TV (Taiwan)" tvg-name="Good TV (Taiwan)" tvg-logo="https://i.imgur.com/k28Kc3o.png" group-title="台湾",Good TV (Taiwan)
@@ -165,6 +173,8 @@ http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 #EXTINF:-1 tvg-id="Pet Club TV" tvg-name="Pet Club TV" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="香港",Pet Club TV
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RTHK TV 31" tvg-name="RTHK TV 31" tvg-logo="https://www.xn--rgv465a.top/tvlogo/RTHK TV 31.png" group-title="香港",RTHK TV 31
+https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
 #EXTINF:-1 tvg-id="Cartoonito Asia" tvg-name="Cartoonito Asia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="新加坡",Cartoonito Asia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
@@ -176,5 +186,7 @@ https://cdn.qd.je/163189/ch8
 https://cdn.qd.je/163189/chu
 #EXTINF:-1 tvg-id="CNA (Singapore)" tvg-name="CNA (Singapore)" tvg-logo="https://i.imgur.com/awIDugE.png" group-title="新加坡",CNA (Singapore)
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
-#EXTINF:-1 tvg-id="CNA Originals" tvg-name="CNA Originals" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/CNA_new_logo.svg/500px-CNA_new_logo.svg.png" group-title="新加坡",CNA Originals
-https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CNA Originals" tvg-name="CNA Originals" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CNA Originals.png" group-title="新加坡",CNA Originals
+https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Discovery Channel Southeast Asia" tvg-name="Discovery Channel Southeast Asia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="新加坡",Discovery Channel Southeast Asia
+http://antm.dynu.net:14285/rtp/232.84.1.47:8262

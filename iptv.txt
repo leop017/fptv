@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-02 10:24:32,http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
+2026-12-02 17:40:31,http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 
 日本,#genre#
 Cartoon Network (Japan),http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
@@ -103,7 +103,7 @@ Cinemax Asia Taiwan,http://125.227.210.55:1001/VideoInput/play.ts
 CTi Variety,http://23.237.10.66:16372
 CTS News,http://seb.sason.top/sc/hsxw_fhd.m3u8
 DaAi 1,https://pulltv1.wanfudaluye.com/live/tv1.m3u8
-DaAi 2,http://nmk.ioapk.com:5050/4gtv-live106/index.m3u8
+DaAi 2,https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 Dali TV,http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 Discovery Asia Taiwan,http://125.227.210.55:1004/VideoInput/play.ts
 EBC Financial News,http://seb.sason.top/sc/dscjxw_fhd.m3u8
@@ -116,7 +116,6 @@ Good TV (Taiwan),https://live.streamingfast.net/osmflivech1.m3u8
 Hakka TV,https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 HBO Asia Taiwan,http://125.227.210.55:1003/VideoInput/play.ts
 Indigenous TV,http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
-MOMO TV,http://nmk.ioapk.com:5050/4gtv-live107/index.m3u8
 NTD TV Asia-Pacific,https://live.ntdtv.com/aplive200/playlist.m3u8
 PTS 3,http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv
 SET News,http://seb.sason.top/sc/sllive_fhd.m3u8
