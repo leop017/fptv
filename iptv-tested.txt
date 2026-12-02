@@ -1,0 +1,95 @@
+🕘️更新时间,#genre#
+2026-12-02 10:02:40,http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
+
+日本,#genre#
+Cartoon Network (Japan),http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
+CGNTV Japan,https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
+Disney Channel (Japan),http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
+Fuji TV,https://fujitv4.mov3.co/hls/fujitv.m3u8
+GSTV,https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
+MNB World,https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd
+MTV (Japan),http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
+NHK General TV JOJG-DTV,https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
+Nippon TV,https://ntv5.mov3.co/hls/ntv.m3u8
+QVC (Japan),https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
+Shop Channel,https://stream3.shopch.jp/HLS/master.m3u8
+TV Asahi,https://tvasahi.mov3.co/hls/tvasahi.m3u8
+TV Tokyo,https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
+TV-U Yamagata,https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
+Weathernews,https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+YTS Yamagata TV,https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
+
+韩国,#genre#
+ABN,https://vod2.abn.co.kr/IPHONE/abn.m3u8
+Arirang Radio,http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+Arirang TV,http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+BBS TV (South Korea),http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
+BTN TV (South Korea),https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
+CJ OnStyle,https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8
+CJ OnStyle+,https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8
+EBS 2TV,https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+EBS English,https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+EBS Kids,https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+EBS Plus 2,https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
+FGTV (South Korea),https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8
+GCN,http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8
+Gongyoung Home Shopping,https://etv.publichs.com/live5.stream/playlist.m3u8
+GS My Shop,https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8
+GS Shop,https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8
+Gugak TV,https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
+Gugbang TV,http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
+HLAJ-DTV,https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
+HLAM-DTV,http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
+HLAN-DTV,https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+HLAO-DTV,http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
+HLAT-DTV,https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
+HLCG-DTV,http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
+HLCQ-DTV,https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
+HLCT-DTV,https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
+HLDQ-DTV,http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
+HLDR-DTV,http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+HLKJ-DTV,http://123.140.197.22/stream/1/play.m3u8
+Home & Shopping,https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8
+Hyundai Home Shopping + Shop,https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8
+KCTV,http://119.77.96.184:1935/chn05/chn05/playlist.m3u8
+KTV (South Korea),https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+Lotte Home Shopping,https://pchlslivesw.lotteimall.com/live/livestream/lotteimalllive_mp4.m3u8
+Lotte OneTV,https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8
+NHTV,http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m3u8
+OUN,https://live.knou.ac.kr/knou1/live1/playlist.m3u8
+RUTC TV,http://d26sxnc75smwvh.cloudfront.net/livehttporigin/rutclive_720p2.stream/playlist.m3u8
+Shinsegae TV Shopping,https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/playlist.m3u8
+Shopping NT,https://live.shoppingntmall.com/live/10011.m3u8
+TBS TV,https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
+TV Chosun 2,http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
+TV Chosun,http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
+W Shopping,https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8
+
+台湾,#genre#
+Beautiful Life TV,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+CGNTV Chinese,https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+Dali TV,http://www.dalitv.com.tw:4568/live/dali/index.m3u8
+Good 2,https://live.streamingfast.net/osmflivech2.m3u8
+Good TV (Taiwan),https://live.streamingfast.net/osmflivech1.m3u8
+Hakka TV,https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
+Indigenous TV,https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+NTD TV Asia-Pacific,https://live.ntdtv.com/aplive200/playlist.m3u8
+Supreme Master TV,https://lbs-us1.suprememastertv.com/720p.m3u8
+TTV News,https://live.wcetv.com/hls/master-ttvnews.m3u8
+TVBS-Asia,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+WXTV,https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+
+香港,#genre#
+Pet Club TV,https://petclub-samsungaus.amagi.tv/playlist.m3u8
+
+澳门,#genre#
+
+新加坡,#genre#
+Cartoonito Asia,http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
+Channel 5 (Singapore),https://cdn.qd.je/163189/ch5
+Channel 8 (Singapore),https://cdn.qd.je/163189/ch8
+Channel U,https://cdn.qd.je/163189/chu
+CNA (Singapore),https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+CNA Originals,https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
+Discovery Channel Southeast Asia,http://antm.dynu.net:14285/rtp/232.84.1.47:8262
+meWATCH LIVE 1,https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
