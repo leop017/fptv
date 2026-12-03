@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Cartoon Network (Japan)" tvg-name="Cartoon Network (Japan)" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Cartoon Network (Japan).png" group-title="🕘️更新时间",2026-12-02 17:40:22
+#EXTINF:-1 tvg-id="Cartoon Network (Japan)" tvg-name="Cartoon Network (Japan)" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Cartoon Network (Japan).png" group-title="🕘️更新时间",2026-12-03 17:05:52
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 #EXTINF:-1 tvg-id="Cartoon Network (Japan)" tvg-name="Cartoon Network (Japan)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="日本",Cartoon Network (Japan)
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
@@ -45,6 +45,8 @@ https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f4
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
 #EXTINF:-1 tvg-id="YTS Yamagata TV" tvg-name="YTS Yamagata TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/YTS2024.svg" group-title="日本",YTS Yamagata TV
 https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
+#EXTINF:-1 tvg-id="NHK World" tvg-name="NHK World-Japan" tvg-logo="https://www.xn--rgv465a.top/tvlogo/NHK World-Japan.png" group-title="日本",NHK World-Japan
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 #EXTINF:-1 tvg-id="ABN" tvg-name="ABN" tvg-logo="https://www.abn.co.kr/resources/images/logo.png" group-title="韩国",ABN
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
 #EXTINF:-1 tvg-id="Arirang Radio" tvg-name="Arirang Radio" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Arirang Radio.png" group-title="韩国",Arirang Radio
@@ -186,7 +188,7 @@ https://cdn.qd.je/163189/ch8
 https://cdn.qd.je/163189/chu
 #EXTINF:-1 tvg-id="CNA (Singapore)" tvg-name="CNA (Singapore)" tvg-logo="https://i.imgur.com/awIDugE.png" group-title="新加坡",CNA (Singapore)
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
-#EXTINF:-1 tvg-id="CNA Originals" tvg-name="CNA Originals" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CNA Originals.png" group-title="新加坡",CNA Originals
-https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CNA Originals" tvg-name="CNA Originals" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/CNA_new_logo.svg/500px-CNA_new_logo.svg.png" group-title="新加坡",CNA Originals
+https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Discovery Channel Southeast Asia" tvg-name="Discovery Channel Southeast Asia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="新加坡",Discovery Channel Southeast Asia
 http://antm.dynu.net:14285/rtp/232.84.1.47:8262
