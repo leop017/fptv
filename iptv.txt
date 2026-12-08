@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-07 17:05:50,http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
+2026-12-08 17:06:26,http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 
 日本,#genre#
 Cartoon Network (Japan),http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
