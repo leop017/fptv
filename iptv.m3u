@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Cartoon Network (Japan)" tvg-name="Cartoon Network (Japan)" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Cartoon Network (Japan).png" group-title="🕘️更新时间",2026-12-08 17:06:26
+#EXTINF:-1 tvg-id="Cartoon Network (Japan)" tvg-name="Cartoon Network (Japan)" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Cartoon Network (Japan).png" group-title="🕘️更新时间",2026-12-09 17:05:52
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 #EXTINF:-1 tvg-id="Cartoon Network (Japan)" tvg-name="Cartoon Network (Japan)" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Cartoon Network (Japan).png" group-title="日本",Cartoon Network (Japan)
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
@@ -198,6 +198,8 @@ http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
 http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
 #EXTINF:-1 tvg-id="W Shopping" tvg-name="W Shopping" tvg-logo="https://www.xn--rgv465a.top/tvlogo/W Shopping.png" group-title="韩国",W Shopping
 https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8
+#EXTINF:-1 tvg-id="WBC TV" tvg-name="WBC TV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/WBC TV.png" group-title="韩国",WBC TV
+https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8
 #EXTINF:-1 tvg-id="YTN" tvg-name="YTN" tvg-logo="https://www.xn--rgv465a.top/tvlogo/YTN.png" group-title="韩国",YTN
 http://202.60.106.14:8080/214/playlist.m3u8
 #EXTINF:-1 tvg-id="Animax Asia Taiwan" tvg-name="Animax Asia Taiwan" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Animax Asia Taiwan.png" group-title="台湾",Animax Asia Taiwan
