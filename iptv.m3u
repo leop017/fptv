@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Cartoon Network (Japan)" tvg-name="Cartoon Network (Japan)" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Cartoon Network (Japan).png" group-title="🕘️更新时间",2026-12-09 17:05:52
+#EXTINF:-1 tvg-id="Cartoon Network (Japan)" tvg-name="Cartoon Network (Japan)" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Cartoon Network (Japan).png" group-title="🕘️更新时间",2026-12-12 17:06:14
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 #EXTINF:-1 tvg-id="Cartoon Network (Japan)" tvg-name="Cartoon Network (Japan)" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Cartoon Network (Japan).png" group-title="日本",Cartoon Network (Japan)
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
@@ -115,7 +115,7 @@ https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HLAW-DTV" tvg-name="HLAW-DTV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/HLAW-DTV.png" group-title="韩国",HLAW-DTV
 http://andong.webcasting.co.kr/live/mbc/playlist.m3u8
 #EXTINF:-1 tvg-id="HLCG-DTV" tvg-name="HLCG-DTV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/HLCG-DTV.png" group-title="韩国",HLCG-DTV
-http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
+https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLCN-DTV" tvg-name="HLCN-DTV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/HLCN-DTV.png" group-title="韩国",HLCN-DTV
 https://media.kjmbc.co.kr/hls/live/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLCQ-DTV" tvg-name="HLCQ-DTV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/HLCQ-DTV.png" group-title="韩国",HLCQ-DTV
@@ -202,8 +202,6 @@ https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8
 https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8
 #EXTINF:-1 tvg-id="YTN" tvg-name="YTN" tvg-logo="https://www.xn--rgv465a.top/tvlogo/YTN.png" group-title="韩国",YTN
 http://202.60.106.14:8080/214/playlist.m3u8
-#EXTINF:-1 tvg-id="Animax Asia Taiwan" tvg-name="Animax Asia Taiwan" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Animax Asia Taiwan.png" group-title="台湾",Animax Asia Taiwan
-http://125.227.210.55:3056/VideoInput/play.ts
 #EXTINF:-1 tvg-id="AXN Asia Taiwan" tvg-name="AXN Asia Taiwan" tvg-logo="https://www.xn--rgv465a.top/tvlogo/AXN Asia Taiwan.png" group-title="台湾",AXN Asia Taiwan
 http://125.227.210.55:4050/VideoInput/play.ts
 #EXTINF:-1 tvg-id="Beautiful Life TV" tvg-name="Beautiful Life TV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Beautiful Life TV.png" group-title="台湾",Beautiful Life TV

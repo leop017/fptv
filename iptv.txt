@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-09 17:05:52,http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
+2026-12-12 17:06:14,http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 
 日本,#genre#
 Cartoon Network (Japan),http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
@@ -55,7 +55,7 @@ HLAO-DTV,http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
 HLAQ-DTV,http://123.254.93.7:1935/tvlive/livestream2/playlist.m3u8
 HLAT-DTV,https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
 HLAW-DTV,http://andong.webcasting.co.kr/live/mbc/playlist.m3u8
-HLCG-DTV,http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
+HLCG-DTV,https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
 HLCN-DTV,https://media.kjmbc.co.kr/hls/live/stream/playlist.m3u8
 HLCQ-DTV,https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
 HLCT-DTV,https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
@@ -99,7 +99,6 @@ WBC TV,https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlis
 YTN,http://202.60.106.14:8080/214/playlist.m3u8
 
 台湾,#genre#
-Animax Asia Taiwan,http://125.227.210.55:3056/VideoInput/play.ts
 AXN Asia Taiwan,http://125.227.210.55:4050/VideoInput/play.ts
 Beautiful Life TV,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
 CGNTV Chinese,https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8

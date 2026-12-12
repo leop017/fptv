@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-09 17:05:47,http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
+2026-12-12 17:06:02,http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 
 日本,#genre#
 Cartoon Network (Japan),http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
@@ -19,10 +19,10 @@ TV Tokyo,https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 TV-U Yamagata,https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
 Weathernews,https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
 YTS Yamagata TV,https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
-NHK World-Japan,https://nhk.lls.pbs.org/index.m3u8
+NHK World-Japan,https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
 韩国,#genre#
 ABN,https://vod2.abn.co.kr/IPHONE/abn.m3u8
-Arirang Radio,https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+Arirang Radio,http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 Arirang TV,https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 BBS TV (South Korea),http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
 BTN TV (South Korea),https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
@@ -86,6 +86,7 @@ WXTV,https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist
 香港,#genre#
 Pet Club TV,https://petclub-samsungaus.amagi.tv/playlist.m3u8
 RTHK TV 31,https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
+ViuTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 澳门,#genre#
 新加坡,#genre#
 Cartoonito Asia,http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
@@ -93,6 +94,6 @@ Channel 5 (Singapore),https://cdn.qd.je/163189/ch5
 Channel 8 (Singapore),https://cdn.qd.je/163189/ch8
 Channel U,https://cdn.qd.je/163189/chu
 CNA (Singapore),https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
-CNA Originals,https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
+CNA Originals,https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8
 Discovery Channel Southeast Asia,http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 KCM,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
