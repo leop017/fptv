@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-12 17:06:02,http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
+2026-12-15 17:37:22,http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 
 日本,#genre#
 Cartoon Network (Japan),http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
@@ -19,11 +19,11 @@ TV Tokyo,https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 TV-U Yamagata,https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
 Weathernews,https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
 YTS Yamagata TV,https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
-NHK World-Japan,https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+NHK World-Japan,https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 韩国,#genre#
 ABN,https://vod2.abn.co.kr/IPHONE/abn.m3u8
-Arirang Radio,http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-Arirang TV,https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+Arirang Radio,http://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+Arirang TV,http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 BBS TV (South Korea),http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
 BTN TV (South Korea),https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
 CJ OnStyle,https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8
@@ -52,7 +52,7 @@ HLCT-DTV,https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
 HLDP-DTV,https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
 HLDQ-DTV,http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
 HLDR-DTV,http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
-HLKJ-DTV,http://123.140.197.22/stream/1/play.m3u8
+HLKJ-DTV,https://media.jibs.co.kr/stream/1/play.m3u8
 Home & Shopping,https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8
 Hyundai Home Shopping,https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8
 Hyundai Home Shopping + Shop,https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8

@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Cartoon Network (Japan)" tvg-name="Cartoon Network (Japan)" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Cartoon Network (Japan).png" group-title="🕘️更新时间",2026-12-12 17:06:02
+#EXTINF:-1 tvg-id="Cartoon Network (Japan)" tvg-name="Cartoon Network (Japan)" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Cartoon Network (Japan).png" group-title="🕘️更新时间",2026-12-15 17:37:22
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 #EXTINF:-1 tvg-id="Cartoon Network (Japan)" tvg-name="Cartoon Network (Japan)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="日本",Cartoon Network (Japan)
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
@@ -46,13 +46,13 @@ https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1da
 #EXTINF:-1 tvg-id="YTS Yamagata TV" tvg-name="YTS Yamagata TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/YTS2024.svg" group-title="日本",YTS Yamagata TV
 https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
 #EXTINF:-1 tvg-id="NHK World" tvg-name="NHK World-Japan" tvg-logo="https://www.xn--rgv465a.top/tvlogo/NHK World-Japan.png" group-title="日本",NHK World-Japan
-https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 #EXTINF:-1 tvg-id="ABN" tvg-name="ABN" tvg-logo="https://www.abn.co.kr/resources/images/logo.png" group-title="韩国",ABN
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
 #EXTINF:-1 tvg-id="Arirang Radio" tvg-name="Arirang Radio" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Arirang Radio.png" group-title="韩国",Arirang Radio
-http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+http://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Arirang TV" tvg-name="Arirang TV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Arirang TV.png" group-title="韩国",Arirang TV
-https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BBS TV (South Korea)" tvg-name="BBS TV (South Korea)" tvg-logo="https://i.imgur.com/01UmXRe.png" group-title="韩国",BBS TV (South Korea)
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="BTN TV (South Korea)" tvg-name="BTN TV (South Korea)" tvg-logo="https://i.imgur.com/sOoS7RQ.png" group-title="韩国",BTN TV (South Korea)
@@ -110,7 +110,7 @@ http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLDR-DTV" tvg-name="HLDR-DTV" tvg-logo="https://i.imgur.com/zVunmpQ.png" group-title="韩国",HLDR-DTV
 http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="HLKJ-DTV" tvg-name="HLKJ-DTV" tvg-logo="https://i.imgur.com/iAz0Psw.png" group-title="韩国",HLKJ-DTV
-http://123.140.197.22/stream/1/play.m3u8
+https://media.jibs.co.kr/stream/1/play.m3u8
 #EXTINF:-1 tvg-id="Home & Shopping" tvg-name="Home & Shopping" tvg-logo="https://i.imgur.com/IcexRXG.png" group-title="韩国",Home & Shopping
 https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8
 #EXTINF:-1 tvg-id="Hyundai Home Shopping" tvg-name="Hyundai Home Shopping" tvg-logo="https://i.imgur.com/NJpECmq.png" group-title="韩国",Hyundai Home Shopping
