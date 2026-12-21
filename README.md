@@ -4,12 +4,12 @@
 
 ## 订阅地址
 
-全量版（158 个频道，六地齐全）：
+全量版（157 个频道，六地齐全）：
 
 - M3U（Kodi / VLC / 播放器）：https://raw.githubusercontent.com/leop017/fptv/main/iptv.m3u
 - TXT（TVBox）：https://raw.githubusercontent.com/leop017/fptv/main/iptv.txt
 
-测速版（90 个频道，美国节点实测可播的子集）：
+测速版（89 个频道，美国节点实测可播的子集）：
 
 - M3U：https://raw.githubusercontent.com/leop017/fptv/main/iptv-tested.m3u
 - TXT：https://raw.githubusercontent.com/leop017/fptv/main/iptv-tested.txt
@@ -27,7 +27,7 @@
 
 | 分组 | 全量版 | 测速版 |
 | --- | --- | --- |
-| 日本 | 20 | 18 |
+| 日本 | 19 | 17 |
 | 韩国 | 71 | 49 |
 | 台湾 | 31 | 12 |
 | 香港 | 18 | 3 |
