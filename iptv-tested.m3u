@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="CGNTV Japan" tvg-name="CGNTV Japan" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CGNTV Japan.png" group-title="🕘️更新时间",2026-12-21 17:06:39
+#EXTINF:-1 tvg-id="CGNTV Japan" tvg-name="CGNTV Japan" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CGNTV Japan.png" group-title="🕘️更新时间",2026-12-24 17:06:20
 #EXTVLCOPT:http-referer=http://japan.cgntv.net/HD_player_jp.html
 #EXTVLCOPT:http-referrer=http://japan.cgntv.net/HD_player_jp.html
 https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
@@ -46,13 +46,11 @@ https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1da
 #EXTINF:-1 tvg-id="YTS Yamagata TV" tvg-name="YTS Yamagata TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/YTS2024.svg" group-title="日本",YTS Yamagata TV
 https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8
 #EXTINF:-1 tvg-id="NHK World" tvg-name="NHK World-Japan" tvg-logo="https://www.xn--rgv465a.top/tvlogo/NHK World-Japan.png" group-title="日本",NHK World-Japan
-https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+https://nhk.lls.pbs.org/index.m3u8
 #EXTINF:-1 tvg-id="ABN" tvg-name="ABN" tvg-logo="https://www.abn.co.kr/resources/images/logo.png" group-title="韩国",ABN
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
 #EXTINF:-1 tvg-id="Arirang Radio" tvg-name="Arirang Radio" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Arirang Radio.png" group-title="韩国",Arirang Radio
-http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Arirang TV" tvg-name="Arirang TV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Arirang TV.png" group-title="韩国",Arirang TV
-http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BBS TV (South Korea)" tvg-name="BBS TV (South Korea)" tvg-logo="https://i.imgur.com/01UmXRe.png" group-title="韩国",BBS TV (South Korea)
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="BTN TV (South Korea)" tvg-name="BTN TV (South Korea)" tvg-logo="https://i.imgur.com/sOoS7RQ.png" group-title="韩国",BTN TV (South Korea)

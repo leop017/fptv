@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-21 17:06:57,https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
+2026-12-24 17:06:29,https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
 
 日本,#genre#
 CGNTV Japan,https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
@@ -26,8 +26,6 @@ NHK World Premium,https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 韩国,#genre#
 ABN,https://vod2.abn.co.kr/IPHONE/abn.m3u8
 Arirang Radio,http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-Arirang TV,http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-Arirang TV,https://freem3u.xyz/api/live/play.m3u8?vid=111
 BBS TV (South Korea),http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
 BTN TV (South Korea),https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
 Channel A,http://channelalive.ktcdn.co.kr/chalivepc/_definst_/atv2/playlist.m3u8
@@ -84,7 +82,6 @@ National Assembly TV,https://github.com/BellezaEmporium/IPTV_Exception/raw/maste
 NBS,https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8
 NHTV,http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m3u8
 NS Home Shopping,https://livestream.nsmall.com/IPHONE/nsmallMobile.m3u8
-NS Shop+,https://shoppstream.nsmall.com/IPHONE/mobile.m3u8
 OUN,https://live.knou.ac.kr/knou1/live1/playlist.m3u8
 RTV (South Korea),https://rtv-stream2.a04f922e9e85c8d25ebfeae3dfd22a67.com/rtv/rtv.m3u8
 RUTC TV,http://d26sxnc75smwvh.cloudfront.net/livehttporigin/rutclive_720p2.stream/playlist.m3u8
@@ -154,7 +151,6 @@ ViuTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 Canal Macau,https://live3.tdm.com.mo/ch2/ch2.live/playlist.m3u8
 Lotus TV,https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
 TDM Entertainment,https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
-TDM Information,https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 TDM Ou Mun,http://61.244.22.4/ch1/ch1.live/playlist.m3u8
 TDM Sports,https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
 TDM-Macau Satellite,https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8

@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="CGNTV Japan" tvg-name="CGNTV Japan" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CGNTV Japan.png" group-title="🕘️更新时间",2026-12-21 17:06:57
+#EXTINF:-1 tvg-id="CGNTV Japan" tvg-name="CGNTV Japan" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CGNTV Japan.png" group-title="🕘️更新时间",2026-12-24 17:06:29
 #EXTVLCOPT:http-referer=http://japan.cgntv.net/HD_player_jp.html
 #EXTVLCOPT:http-referrer=http://japan.cgntv.net/HD_player_jp.html
 https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
@@ -58,10 +58,6 @@ https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
 #EXTINF:-1 tvg-id="Arirang Radio" tvg-name="Arirang Radio" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Arirang Radio.png" group-title="韩国",Arirang Radio
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Arirang TV" tvg-name="Arirang TV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Arirang TV.png" group-title="韩国",Arirang TV
-http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Arirang TV" tvg-name="Arirang TV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/Arirang TV.png" group-title="韩国",Arirang TV
-https://freem3u.xyz/api/live/play.m3u8?vid=111
 #EXTINF:-1 tvg-id="BBS TV (South Korea)" tvg-name="BBS TV (South Korea)" tvg-logo="https://www.xn--rgv465a.top/tvlogo/BBS TV (South Korea).png" group-title="韩国",BBS TV (South Korea)
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="BTN TV (South Korea)" tvg-name="BTN TV (South Korea)" tvg-logo="https://www.xn--rgv465a.top/tvlogo/BTN TV (South Korea).png" group-title="韩国",BTN TV (South Korea)
@@ -174,8 +170,6 @@ https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8
 http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m3u8
 #EXTINF:-1 tvg-id="NS Home Shopping" tvg-name="NS Home Shopping" tvg-logo="https://www.xn--rgv465a.top/tvlogo/NS Home Shopping.png" group-title="韩国",NS Home Shopping
 https://livestream.nsmall.com/IPHONE/nsmallMobile.m3u8
-#EXTINF:-1 tvg-id="NS Shop+" tvg-name="NS Shop+" tvg-logo="https://www.xn--rgv465a.top/tvlogo/NS Shop+.png" group-title="韩国",NS Shop+
-https://shoppstream.nsmall.com/IPHONE/mobile.m3u8
 #EXTINF:-1 tvg-id="OUN" tvg-name="OUN" tvg-logo="https://www.xn--rgv465a.top/tvlogo/OUN.png" group-title="韩国",OUN
 https://live.knou.ac.kr/knou1/live1/playlist.m3u8
 #EXTINF:-1 tvg-id="RTV (South Korea)" tvg-name="RTV (South Korea)" tvg-logo="https://www.xn--rgv465a.top/tvlogo/RTV (South Korea).png" group-title="韩国",RTV (South Korea)
@@ -307,8 +301,6 @@ https://live3.tdm.com.mo/ch2/ch2.live/playlist.m3u8
 https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
 #EXTINF:-1 tvg-id="TDM Entertainment" tvg-name="TDM Entertainment" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TDM Entertainment.png" group-title="澳门",TDM Entertainment
 https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
-#EXTINF:-1 tvg-id="TDM Information" tvg-name="TDM Information" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TDM Information.png" group-title="澳门",TDM Information
-https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 #EXTINF:-1 tvg-id="TDM Ou Mun" tvg-name="TDM Ou Mun" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TDM Ou Mun.png" group-title="澳门",TDM Ou Mun
 http://61.244.22.4/ch1/ch1.live/playlist.m3u8
 #EXTINF:-1 tvg-id="TDM Sports" tvg-name="TDM Sports" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TDM Sports.png" group-title="澳门",TDM Sports
